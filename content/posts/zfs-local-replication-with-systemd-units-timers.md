@@ -100,10 +100,16 @@ sudo zfs create -p pool-2/backups/pool-1
 Next, send over the very first snapshot. In this case the dataset is encrypted, so the `--raw` and `--props` flags are used to send over the dataset exactly as it exists on disk with all of its custom properties:
 
 ```bash
-sudo zfs send --raw --props pool-1/dataset2@autosnapshot-1-day-ago | zfs receive -Fv pool-2/backups/pool-1/dataset2@autosnapshot-1-day-ago
+sudo zfs send --raw --props pool-1/dataset2@autosnapshot-1-day-ago | sudo zfs receive -Fv pool-2/backups/pool-1/dataset2@autosnapshot-1-day-ago
 ```
 
 The reason for manually running this command is because it does not include the previous snapshot as an option (`-i`) - something the unit file relies on.
+
+{% note(title="Note") %}
+
+You can monitor the progress of the transfer by sandwiching a `| pv |` ([Pipe Viewer](https://www.ivarch.com/programs/pv.shtml)) between the send and receive commands.
+
+{% end %}
 
 Finally, the autoreplication service + timer can be started:
 
