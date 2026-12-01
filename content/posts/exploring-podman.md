@@ -52,7 +52,7 @@ Since this is my first foray into Podman, this setup may have some blind spots. 
 Installing is pretty simple:
 
 ```bash
-$ sudo dnf install podman
+sudo dnf install podman
 ```
 
 By default, rootless configuration should work out-of-the-box for a modern Linux OS. Since RedHat is Podman's primary corporate backer, you will find best support for it on RHEL/Fedora installations.
@@ -60,29 +60,29 @@ By default, rootless configuration should work out-of-the-box for a modern Linux
 I wanted to fully utilize a rootless Podman configuration, so I decided that a dedicated non-admin user without `sudo` access would be a solid security posture to run containers from. 
 
 ```bash
-$ sudo useradd podrunner --shell /usr/bin/zsh --create-home
+sudo useradd podrunner --shell /usr/bin/zsh --create-home
 ```
 
 The only way to get to this user is through an SSH key that was manually added through a regular admin account on the server.
 
 ```bash
-$ sudo mkdir /home/podrunner/.ssh/
-$ sudo vi /home/podrunner/.ssh/authorized_keys
-$ sudo chown -R podrunner: /home/podrunner/.ssh/
-$ sudo chmod -R u=rwX,go= /home/podrunner/.ssh/
-$ sudo restorecon -Rv /home/podrunner/.ssh/
+sudo mkdir /home/podrunner/.ssh/
+sudo vi /home/podrunner/.ssh/authorized_keys
+sudo chown -R podrunner: /home/podrunner/.ssh/
+sudo chmod -R u=rwX,go= /home/podrunner/.ssh/
+sudo restorecon -Rv /home/podrunner/.ssh/
 ```
 
 Before logging into the `podrunner` account, enable lingering so that containers can start & run without requiring you to log in first:
 
 ```bash
-$ sudo loginctl enable-linger podrunner
+sudo loginctl enable-linger podrunner
 ```
 
 Now, you can log into the account using SSH (after exiting the admin session). You cannot use `sudo` or `su` to become the `podrunner` account, since [neither of those will start a login session](https://www.redhat.com/en/blog/sudo-rootless-podman).
 
 ```bash
-$ ssh podrunner@fedora
+ssh podrunner@fedora
 ```
 
 
