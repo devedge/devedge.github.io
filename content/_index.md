@@ -8,8 +8,8 @@ lang = 'en'
 footer = false
 
 # If you don't want to display id/bio/avatar, simply comment out that line
-name = "Richard Pajerski II"
-id = "devedge"
+name = "devedge"
+#id = "devedge"
 bio = "Systems Engineer | Astral Projection Enthusiast (CLI-variant)"
 avatar = "img/devedge.svg"
 links = [
