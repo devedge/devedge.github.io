@@ -11,9 +11,8 @@ Given my last post, you wouldn't be remiss to think I was in the process of buil
 
 When managing servers, there are 2 general approaches: either as 'cattle' or as 'pets'. While the 'cattle' method is preferable since servers can be easily swapped out, the reality is that since all of my servers have different physical capabilities, they are more easily managed as 'pets'. As a result, I have been diving deep into rootless Podman.
 
-{% note(title="Note") %}
-This post will be from the perspective of setting up Podman on a server rather than on Podman Desktop
-{% end %}
+> [!NOTE]
+> This post will be from the perspective of setting up Podman on a server rather than on Podman Desktop
 
 
 ## Poor Documentation

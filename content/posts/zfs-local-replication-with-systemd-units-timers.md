@@ -105,11 +105,8 @@ sudo zfs send --raw --props pool-1/dataset2@autosnapshot-1-day-ago | sudo zfs re
 
 The reason for manually running this command is because it does not include the previous snapshot as an option (`-i`) - something the unit file relies on.
 
-{% note(title="Note") %}
-
-You can monitor the progress of the transfer by sandwiching a `| pv |` ([Pipe Viewer](https://www.ivarch.com/programs/pv.shtml)) between the send and receive commands.
-
-{% end %}
+> [!NOTE]
+> You can monitor the progress of the transfer by sandwiching a `| pv |` ([Pipe Viewer](https://www.ivarch.com/programs/pv.shtml)) between the send and receive commands.
 
 Finally, the autoreplication service + timer can be started:
 

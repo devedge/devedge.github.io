@@ -5,7 +5,7 @@ template = "prose.html"
 
 [extra]
 title = "GPG — devedge"
-copy = true # show copy button in code block
+code_copy = true # show copy button in code block
 +++
 
 ```

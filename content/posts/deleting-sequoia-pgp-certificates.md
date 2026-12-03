@@ -72,9 +72,9 @@ Keystore:
 
 Navigate to these directories and delete everything. You can confirm that this worked by running `sq cert list` and `sq key list` - no keys or certificates should show up.
 
-{% note(title="Note") %}
-If you have GNUPG set up, Sequoia-PGP will automatically pick up keys in the `~/.gnupd/` directory
-{% end %}
+> [!NOTE]
+> If you have GNUPG set up, Sequoia-PGP will automatically pick up keys in the `~/.gnupd/` directory
+
 
 ## Re-import keys & certs
 

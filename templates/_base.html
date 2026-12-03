@@ -1,3 +1,4 @@
+{% set color_scheme = config.extra.color_scheme if config.extra.color_scheme is defined else "auto" %}
 <!DOCTYPE html>
 
 <html lang="{% block lang %}{% endblock lang %}">

@@ -34,7 +34,6 @@ github_alerts = true
 style = "class"
 light_theme = "github-light"
 dark_theme = "github-dark"
-# theme = "catppuccin-mocha"
 
 [slugify]
 paths = "on"
@@ -42,16 +41,27 @@ taxonomies = "on"
 anchors = "on"
 
 [extra]
-sections = [
-  { name = "posts", path = "/posts", is_external = false },
-  { name = "tags", path = "/tags", is_external = false },
-  { name = "future", path = "/future", is_external = false },
-  { name = "gpg", path = "/gpg", is_external = false },
+# If you don't want to display id/bio/avatar, simply comment out that line
+name = "devedge"
+#handle = "devedge"
+bio = "Systems Engineer | Astral Projection Enthusiast (CLI-variant)"
+avatar = "img/devedge.svg"
+links = [
+    { name = "GitHub", icon = "github", url = "https://github.com/devedge" },
+    { name = "LinkedIn", icon = "linkedin", url = "https://linkedin.com/in/richardp02" }
 ]
+
+nav = [
+  { name = "posts", path = "/posts"},
+  { name = "tags", path = "/tags"},
+  { name = "future", path = "/future"},
+  { name = "gpg", path = "/gpg"},
+]
+
 blog_section_path = "/posts"
 
 back_link_text = "Back" # Text of the back button
-force_theme = false # false | "light" | "dark"
+color_scheme = "auto" # "auto" | "light" | "dark"
 
 footer_copyright = "© 2015-2026 devedge"
 footer_credits = true # Whether to show "Built with zola and serene" in footer
