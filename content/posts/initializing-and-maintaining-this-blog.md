@@ -26,6 +26,19 @@ To update, the [Update](https://github.com/isunjn/serene/blob/latest/USAGE.md#up
 git submodule update --remote themes/serene
 ```
 
+{% tip(title="Tip") %}
+[Update 2026-12-02]: The theme can also be updated to a specific version with:
+```bash
+cd themes/serene
+git fetch
+git checkout v5.7.0
+cd ../../
+git add themes/serene
+git commit -m "Update Serene theme to v5.7.0"
+```
+{% end %}
+
+
 The local environment can be previewed by running the `zola` webserver:
 
 ```bash
