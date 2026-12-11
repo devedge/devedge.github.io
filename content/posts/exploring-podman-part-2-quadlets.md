@@ -182,7 +182,7 @@ The most minimal valid Container Quadlet only needs to specify the `Image=`:
 
 ```ini,name=hello-world.container
 [Container]
-Image=docker.io/library/hello-world:latest
+Image=quay.io/podman/hello:latest
 ```
 
 However, you will likely want to do more. For example, here is a super minimal `nginx` instance that serves up a single HTML page: 
