@@ -20,6 +20,7 @@ At any one point in time, I have dozens of active projects. This is an effort to
 ### Planned
 
 - Deploy modded Terraria server (tModLoader, Catalyst Mod) in rootless Podman Quadlets
+- Image headers for posts in Serene theme
 
 ### Hold
 
