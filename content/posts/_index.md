@@ -1,5 +1,5 @@
 +++
-title = "Posts"
+title = "Posts — devedge"
 description = ""
 sort_by = "date"
 template = "posts.html"

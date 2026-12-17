@@ -1,5 +1,5 @@
 +++
-title = "GPG"
+title = "GPG — devedge"
 description = "GPG key for devedge"
 template = "prose.html"
 

@@ -1,5 +1,5 @@
 +++
-title = "Activity"
+title = "Current Activity — devedge"
 description = "Current Activity"
 template = "prose.html"
 
@@ -32,6 +32,7 @@ At any one point in time, I have dozens of active projects. This is an effort to
 
 ### Completed
 
+- Homebridge deployment in rootless Podman Quadlet
 - IPv6 ULA deployment in UniFi
 - VLAN-tagged networks & firewall segmentation in UniFi
 
