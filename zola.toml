@@ -54,8 +54,8 @@ links = [
 nav = [
   { name = "posts", path = "/posts"},
   { name = "tags", path = "/tags"},
-  { name = "future", path = "/future"},
   { name = "gpg", path = "/gpg"},
+  { name = "activity-status", path = "/activity-status"},
 ]
 
 blog_section_path = "/posts"
