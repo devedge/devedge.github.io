@@ -5,16 +5,13 @@ template = "prose.html"
 
 [extra]
 title = "Current Activity"
-subtitle = "Last Update: 2026-12-17"
+subtitle = "Last Update: 2026-12-19"
 +++
 
 At any one point in time, I have dozens of active projects. This is an effort to categorize and organize them by status.
 
 ### Active
 
-- Upgrade servers to Fedora 45 to pull in Podman 6+ with its `pasta` network stack
-    - This should allow for source IP preservation behind NAT in a rootless context
-    - Prerequisite for game servers
 - Test binding rootless Podman containers to DMZ VLAN
 
 ### Planned
@@ -33,6 +30,9 @@ At any one point in time, I have dozens of active projects. This is an effort to
 
 ### Completed
 
+- Upgrade servers to Fedora 45 to pull in Podman 6+ with its `pasta` network stack
+    - This should allow for source IP preservation behind NAT in a rootless context
+    - Prerequisite for game servers
 - Homebridge deployment in rootless Podman Quadlet
 - IPv6 ULA deployment in UniFi
 - VLAN-tagged networks & firewall segmentation in UniFi
