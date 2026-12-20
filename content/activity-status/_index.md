@@ -5,18 +5,18 @@ template = "prose.html"
 
 [extra]
 title = "Current Activity"
-subtitle = "Last Update: 2026-12-19"
+subtitle = "Last Update: 2026-12-20"
 +++
 
 At any one point in time, I have dozens of active projects. This is an effort to categorize and organize them by status.
 
 ### Active
 
+- Deploy modded Terraria server (tModLoader, Catalyst Mod) in rootless Podman Quadlets
 - Test binding rootless Podman containers to DMZ VLAN
 
 ### Planned
 
-- Deploy modded Terraria server (tModLoader, Catalyst Mod) in rootless Podman Quadlets
 - Image headers for posts in Serene theme
 
 ### Hold
