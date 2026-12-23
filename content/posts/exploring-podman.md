@@ -3,7 +3,7 @@ title = "Exploring Podman"
 date = "2026-12-01 00:34:26"
 
 [taxonomies]
-tags = ["podman", "quadlet", "docker-compose", "systemd"]
+tags = ["podman", "quadlets", "docker-compose", "systemd"]
 +++
 
 

@@ -3,7 +3,7 @@ title = "Exploring Podman Part 2 - Quadlets"
 date = "2026-12-10 17:15:22"
 
 [taxonomies]
-tags = ["podman", "quadlet", "rootless"]
+tags = ["podman", "quadlets", "rootless"]
 +++
 
 
